@@ -1,4 +1,4 @@
-1. Introduction: What are Data Structures?
+## 1. Introduction: What are Data Structures?
 A data structure is a way of organizing and storing data so that a program can access and manage it efficiently.
 
 For example, imagine building an application that needs to manage:
@@ -6,11 +6,11 @@ For example, imagine building an application that needs to manage:
 - Customers waiting to be served.
 - Tasks waiting to be processed.
 - Actions that users might want to undo.
-Two common data structures are:
+## Two common data structures are:
 1. Stack — Last In, First Out (LIFO).
 2. Queue — First In, First Out (FIFO).
 
-2. Stacks: Last In, First Out (LIFO)
+## 2. Stacks: Last In, First Out (LIFO)
 LIFO
 A stack follows the Last In, First Out principle.
 
@@ -24,9 +24,11 @@ For example:
 3. Add Plate 3.
 4. Remove a plate.
 The first plate removed will be Plate 3.
-Stack operations in Ruby
+
+## Stack operations in Ruby
 Ruby arrays provide two important methods for implementing stacks.
-Method	Purpose
+
+## Method	Purpose
 push	Adds an item to the end of an array.
 pop	Removes and returns the last item.
 
@@ -54,7 +56,7 @@ Output:
 Plate 3
 
 
-Why Plate 3?
+`Why Plate 3?`
 
 Because pop always removes the last item in the array.
 Understanding the Stack class
@@ -88,7 +90,7 @@ Output:
 Removed: Plate 2
 
 
-Understanding the code:
+## Understanding the code:
 - initialize creates an empty array whenever a new stack object is created.
 - @stack stores the plates.
 - add_plate adds a plate using push.
@@ -102,7 +104,7 @@ It checks whether the stack is empty before attempting to remove an item.
 
 This is an example of defensive programming.
 
-3. Queues: First In, First Out (FIFO)
+## 3. Queues: First In, First Out (FIFO)
 FIFO
 A queue follows the First In, First Out principle.
 
@@ -183,13 +185,13 @@ Output:
 Removed: Person 1
 
 
-Understanding the code:
+## Understanding the code:
 - initialize creates an empty queue.
 - enqueue_person adds someone to the end.
 - dequeue_person removes the person at the beginning.
 - empty? checks whether the queue has any people.
 
-4. Stack vs Queue
+## 4. Stack vs Queue
 This is the most important comparison in this lesson.
 Feature	Stack	Queue
 Principle	LIFO	FIFO
@@ -221,7 +223,7 @@ puts items.shift
 
 The difference is the method used to remove an item.
 
-5. Where Are Stacks Used?
+## 5. Where Are Stacks Used?
 A. Undo systems
 Text editors use stacks to manage actions.
 
@@ -239,7 +241,7 @@ A stack-like history can help a browser return to the most recently visited page
 D. Expression evaluation
 Stacks are used to evaluate mathematical expressions and process expressions in programming languages.
 
-6. Where Are Queues Used?
+## 6. Where Are Queues Used?
 A. Print jobs
 When several people send documents to a printer, the documents can be printed in the order they were submitted.
 B. Task scheduling
@@ -253,7 +255,7 @@ Applications can place events in a queue and process them sequentially.
 E. Customer service
 Customers are served in the order they arrive, unless a priority system changes that order.
 
-7. Combining Stacks and Queues in One Application
+## 7. Combining Stacks and Queues in One Application
 Imagine building a text editor that supports:
 - Undo functionality.
 - Document printing.
@@ -307,12 +309,12 @@ Undo: Inserted image
 Print: Proposal.docx
 
 
-Why does this happen?
+# Why does this happen?
 - The stack removes the most recent change first.
 - The queue processes the oldest print job first.
 We use two different data structures because the two operations have different requirements.
 
-8. Four Important Ruby Array Methods
+## 8. Four Important Ruby Array Methods
 Make sure you understand these four methods.
 Method	What it does	Example
 push	Adds an item to the end	items.push("A")
