@@ -1,0 +1,1 @@
+A Domain Specific Language (DSL) is a programming language designed for a particular kind of application.
